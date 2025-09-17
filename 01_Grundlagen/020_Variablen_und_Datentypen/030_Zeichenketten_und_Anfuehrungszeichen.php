@@ -27,7 +27,7 @@ $name = trim(fgets(STDIN));
 
 // TODO: Schreibe hier deinen Code
 // Erstelle die Variable $greeting mit doppelten Anführungszeichen und Variableninterpolation
-
+$greeting = "Welcome to PHP, $name!";
 // Gib die Begrüßung aus
 echo $greeting;
 ?>
